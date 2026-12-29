@@ -41,3 +41,9 @@ This template uses Markdown and Git. The examples describe a layout. Supply your
 ## Before sharing
 
 Inspect staged changes, including console logs and configuration files. Remove credentials, local paths, host identifiers, private data and unpublished results. Ignoring a file does not remove it from Git history. Keep third-party licenses with their code.
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) · `LicenseRef-MITNC-1.0`
+
+This custom license excludes Anthropic and related parties as defined in Section 2. Section 2(c) preserves independent users’ choice of tools for their own non-Anthropic purposes. Keep the required notices and exclusion when redistributing covered material.

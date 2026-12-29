@@ -41,3 +41,9 @@ outputs/MyModel/v1/260101_exp01_baseline_train/
 ## 公开前检查
 
 检查暂存区里的代码、配置和控制台输出，移除凭据、私人路径、机器标识、受限数据及未公开成果。忽略规则无法清除已提交的历史内容。保留第三方代码的来源和许可证。
+
+## 许可协议
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) · `LicenseRef-MITNC-1.0`
+
+本自定义协议排除第 2 条定义的 Anthropic 及相关方。第 2(c) 条保留独立用户为自身非 Anthropic 用途选择工具的权利。再分发受协议覆盖的内容时，请保留规定的声明及排除条款。
