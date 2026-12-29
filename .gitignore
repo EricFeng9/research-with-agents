@@ -1,0 +1,75 @@
+# Local scratch space, datasets and large artifacts
+/temp/
+/datasets/
+/cache/
+/checkpoints/
+/.local/
+# Keep only reviewed text under experiment log directories
+*.log
+/outputs/**
+!/outputs/**/
+!/outputs/**/log/**/*.log
+!/outputs/**/log/**/*.txt
+!/outputs/**/log/**/*.md
+!/outputs/**/log/**/*.yaml
+!/outputs/**/log/**/*.yml
+!/outputs/**/log/**/*.json
+!/outputs/**/log/**/*.jsonl
+!/outputs/**/log/**/*.csv
+!/outputs/**/log/**/*.tsv
+!/outputs/**/log/**/*.sh
+/outputs/**/raw/
+# Local configuration and credentials
+.env
+.env.*
+*.local.*
+*.private.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+credentials.*
+secrets.*
+id_rsa*
+id_ed25519*
+.ssh/
+.netrc
+# Model and data files
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.bin
+*.npy
+*.npz
+*.pkl
+*.parquet
+*.tar
+*.tar.gz
+*.zip
+*.tfrecord*
+events.out.tfevents.*
+wandb/
+# Development
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+.idea/
+.vscode/
+# LaTeX build files
+*.aux
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out
