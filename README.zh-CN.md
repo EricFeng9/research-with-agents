@@ -44,6 +44,4 @@ outputs/MyModel/v1/260101_exp01_baseline_train/
 
 ## 许可协议
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) · `LicenseRef-MITNC-1.0`
-
-本自定义协议排除第 2 条定义的 Anthropic 及相关方。第 2(c) 条保留独立用户为自身非 Anthropic 用途选择工具的权利。再分发受协议覆盖的内容时，请保留规定的声明及排除条款。
+本项目采用 [The Shop](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE) 发布的 [MIT + No Capture License (MITNC-1.1)](LICENSE)，标识为 `LicenseRef-MITNC-1.1`。这是一份源码可用许可证，授权限制详见第 2 条。

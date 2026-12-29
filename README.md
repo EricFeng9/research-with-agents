@@ -44,6 +44,4 @@ Inspect staged changes, including console logs and configuration files. Remove c
 
 ## License
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) · `LicenseRef-MITNC-1.0`
-
-This custom license excludes Anthropic and related parties as defined in Section 2. Section 2(c) preserves independent users’ choice of tools for their own non-Anthropic purposes. Keep the required notices and exclusion when redistributing covered material.
+This project uses the [MIT + No Capture License (MITNC-1.1)](LICENSE) published by [The Shop](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE) (`LicenseRef-MITNC-1.1`). This is a source-available license. See Section 2 for exclusions and restrictions.
